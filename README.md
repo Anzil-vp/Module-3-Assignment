@@ -4,7 +4,7 @@ A responsive e-commerce frontend built with React, React Router, Context API, Ax
 
 ## Live Demo
 
-- **Live URL:** `<insert-your-netlify-url-here>`
+- **Live URL:** `https://shopnest-assignment.netlify.app/`
 
 ## Features
 
